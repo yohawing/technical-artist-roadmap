@@ -597,7 +597,7 @@ CodingAgent黎明期の展示制作の一つのやり方として記録になれ
 ## 参考記事
 
 - [ElevenLabs ドキュメント](https://elevenlabs.io/docs/overview)（Conversational AI・TTS・Scribe音声認識）
-- [Jev（TypeSafe Decision Model）](https://jevtypesafeai.com/)（ミリ秒単位の宛先・意図・好意・告白判定）
+- [TypeSafe（Jev）ドキュメント](https://docs.typesafe.ai/)（ミリ秒単位の宛先・意図・好意・告白判定）
 - [Cloudflare Workers / Durable Objects ドキュメント](https://developers.cloudflare.com/durable-objects/)（管理画面・受付Worker・状態管理と利用上限の制御）
 - [Tailscale ドキュメント](https://tailscale.com/kb)（開発PC〜会場展示PC群を結ぶVPNとSSH運用）
 - [Haas-ASR（GitHub）](https://github.com/third-intelligence/Haas-ASR)（ローカルGPUで検証・運用した日本語音声認識モデル）

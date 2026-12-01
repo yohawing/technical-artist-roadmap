@@ -1,9 +1,9 @@
 ---
-title: 音声対話AIを使ったの展示制作記録
+title: 音声対話AIを使った展示制作記録2026
 type: tech
 topics: ["VoiceAgent", "AI", "Cloudflare", "ElevenLabs"]
 emoji: 🎙️
-published: false
+published: true
 ---
 
 ## はじめに

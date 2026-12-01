@@ -6,6 +6,10 @@ emoji: 🎙️
 published: true
 ---
 
+:::message
+この記事は「[PY - PARTY TECH STUDIO Advent Calendar 2026](https://qiita.com/advent-calendar/2026/p-y)」の2日目の記事です。
+:::
+
 ## はじめに
 
 こんにちは、PYのテクニカルアーティストの与羽です。
